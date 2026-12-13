@@ -1,1 +1,1 @@
- numpy, scipy and pytest
+ numpy, scipy, pytest, matplotlib
